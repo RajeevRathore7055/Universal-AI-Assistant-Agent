@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+build/
+dist/
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Env vars (never commit real secrets)
+.env
+
+# Docker
+*.tar
+
+# AWS
+.aws/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log

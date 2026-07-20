@@ -1,0 +1,13 @@
+services:
+  universal-ai-assistant:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./app:/app/app
+      - ./frontend:/app/frontend
+    restart: unless-stopped

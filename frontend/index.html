@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal AI Assistant</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.6/marked.min.js"></script>
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="app-header">
+      <div class="header-left">
+        <span class="logo-dot"></span>
+        <h1>Universal AI Assistant</h1>
+      </div>
+      <div class="header-right">
+        <button id="clearBtn" class="icon-btn" title="Clear conversation (Ctrl+K)">Clear</button>
+        <button id="themeToggle" class="icon-btn" title="Toggle dark mode">🌙</button>
+      </div>
+    </header>
+
+    <main class="chat-area" id="chatArea">
+      <div class="welcome-message" id="welcomeMessage">
+        <h2>Ask me anything</h2>
+        <p>Technology, programming, math, history, business, health, career advice — any domain.</p>
+      </div>
+      <div id="messages"></div>
+      <div class="typing-indicator" id="typingIndicator" style="display:none;">
+        <span></span><span></span><span></span>
+      </div>
+    </main>
+
+    <footer class="input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="messageInput"
+          placeholder="Type your question... (Enter to send, Shift+Enter for new line)"
+          rows="1"
+        ></textarea>
+        <button id="sendBtn" class="send-btn" title="Send (Enter)">Send</button>
+      </div>
+      <p class="hint">Enter to send · Shift+Enter for new line · Ctrl+K to clear</p>
+    </footer>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
